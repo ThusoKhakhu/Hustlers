@@ -1,0 +1,34 @@
+{
+  "name": "hustlers",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "dev": "node scripts/configure-amplify.mjs && ng serve",
+    "start": "npm run dev",
+    "build": "node scripts/configure-amplify.mjs && ng build",
+    "watch": "node scripts/configure-amplify.mjs && ng build --watch --configuration development",
+    "test": "ng test"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.9",
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.0",
+    "jsdom": "^31.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hustlers",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist/hustlers/browser"
+  },
+  "backend": {
+    "auth": {
+      "appName": "hustlers",
+      "emailAndPassword": {
+        "enabled": true
+      }
+    }
+  }
+}
